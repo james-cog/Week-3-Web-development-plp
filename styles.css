@@ -1,0 +1,41 @@
+h1 {
+    color: hsl(140, 100%, 50%);
+    font-size: 36px;
+    text-align: center;
+}
+p {
+    color:hsl(30, 72%, 45%);
+}
+marquee {
+    color: hsl(200, 100%, 50%);
+    font-size: 24px;
+    font-weight: bold;
+}
+body {
+    background-color: hsl(210, 50%, 90%);
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+h3 {
+    color: hsl(300, 100%, 50%);
+    font-size: 24px;
+    text-decoration: underline;
+}
+#fruits {
+    padding-left: 0px;
+    color: hsl(30, 100%, 50%);
+}
+#fruits li {
+    margin: 5px 0;
+    font-size: 15px;
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: hsl(120, 100%, 50%);
+    border: 2px solid hsl(0, 0%, 0%);
+    display: flex;
+    align-items: center;
+    margin: 20px auto;
+    font-weight: bold;
+}
